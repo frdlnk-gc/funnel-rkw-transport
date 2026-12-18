@@ -1,0 +1,137 @@
+{
+ "firma": "RKW Transport",
+ "firma_genitiv": "von RKW Transport",
+ "stelle": "Silofahrer / Berufskraftfahrer (m/w/d)",
+ "ort": "Kehl",
+ "plz": "77694",
+ "branche": "landwirtschaft",
+ "stelle_id": 1579,
+ "farbe_primary": "#2A7A10",
+ "farbe_secondary": "#FF9900",
+ "region_badge": "Kehl & Umgebung",
+ "benefit_top": "Jeden Abend zu Hause",
+ "gehalt": "bis zu 3.500 € pro Monat",
+ "benefits": [
+  "Bis zu 3.500 € pro Monat",
+  "Jeden Abend zu Hause: regionaler Nahverkehr rund um Kehl",
+  "Feste Arbeitszeiten ohne Wochenendarbeit",
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Moderne Silofahrzeuge",
+  "Sicherheit der ZG Raiffeisen-Gruppe mit der Atmosphäre eines eingespielten Teams",
+  "Weihnachtsgeld und betriebliche Altersvorsorge",
+  "Rabatte bei Partnerunternehmen",
+  "Flache Hierarchien, freundliches Arbeitsklima und regelmäßige Firmenfeiern"
+ ],
+ "aufgaben": [
+  "Du steuerst unsere modernen Silofahrzeuge im regionalen Nahverkehr rund um Kehl",
+  "Du belieferst landwirtschaftliche Betriebe und weitere Kunden mit Futtermitteln",
+  "Fachgerechte Beladung über Domdeckel",
+  "Entladung mittels Kompressor direkt beim Kunden",
+  "Umgang mit Deichselanhängern",
+  "Freundlicher Kontakt zu unseren Kunden vor Ort"
+ ],
+ "anforderung": "Du hast den Führerschein der Klasse CE und die eingetragene Kennziffer 95 (Berufskraftfahrerqualifikation). Du bist schwindelfrei, hast keine Angst vor Hunden (bei Anlieferungen auf den Höfen) und arbeitest selbstständig, zuverlässig, pünktlich und flexibel. Sicherer Umgang mit Deichselanhängern ist von Vorteil, aber kein Muss. Gute Deutschkenntnisse in Wort und Schrift.",
+ "fachrichtungen_frage": "Was bringst du mit?",
+ "fachrichtungen": [
+  {
+   "label": "Berufskraftfahrer mit CE + 95",
+   "icon": "🚛",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung mit Silo- oder Tankzug",
+     "icon": "🏭"
+    },
+    {
+     "label": "Mehrere Jahre LKW-Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "Erste Erfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Führerschein CE, ohne Kennziffer 95",
+   "icon": "🚚",
+   "qualifikationen": [
+    {
+     "label": "Mehrere Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "Erste Erfahrung",
+     "icon": "🌱"
+    },
+    {
+     "label": "Noch keine Erfahrung",
+     "icon": "🎒"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "🎓"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Quereinsteiger",
+     "icon": "🌱"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse CE",
+   "icon": "🚛"
+  },
+  {
+   "label": "Klasse C (ohne E)",
+   "icon": "🚚"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "2015",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "20",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "RKW Transport aus Kehl beliefert mit modernen Silofahrzeugen vor allem landwirtschaftliche Betriebe mit Futtermitteln. Hier bekommst du die beste Mischung aus familiär und Konzern: die persönliche Atmosphäre eines eingespielten Teams, verbunden mit der Sicherheit der ZG Raiffeisen-Gruppe."
+ },
+ "kunde_tab": "154 RKW Transport",
+ "quelle": "https://rkw-transport.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-silozug-hof.jpg",
+ "bilder": [
+  "img/portal/lp-01-silozug-werk.jpg",
+  "img/portal/lp-02-silozug-feld.jpg",
+  "img/portal/lp-03-silozug-hof.jpg",
+  "img/portal/lp-04-winter.jpg",
+  "img/portal/lp-05-abendrot.jpg",
+  "img/portal/lp-06-silozug-halle.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Kehl (77694)"
+ },
+ "meta_geo": [
+  "Weststraße 30, 77694 Kehl"
+ ]
+}
